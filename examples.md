@@ -10,9 +10,7 @@ When called they give a resulting output as described by the following. The prev
 
 The following line should not give a visible output, it only gives output in the console.
 
-```wikicode
-{{#invoke:Test|carp}}
-```
+    {{#invoke:Test|carp}}
 
 ### cluck
 
@@ -22,10 +20,12 @@ The following line should not give a visible output, it only gives output in the
 
 ### croak
 
+The following line should give an error message reading “Lua error: Croak called: croak croak croak.”
+
+    {{#invoke:Test|croak}}
+
 ### Confess
 
 The following line should give an error message reading “Lua error in Module:Test at line 22: Confess called: confess confess confess.” The line number can change somewhat.
 
-```wikicode
-{{#invoke:Test|confess}}
-```
+    {{#invoke:Test|confess}}
