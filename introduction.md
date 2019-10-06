@@ -16,7 +16,7 @@ The following line should not give a visible output, it should only give output 
 
     {{#invoke:Test|carp}}
 
-This is 
+This is the lowest level reporting, it gives only a one-liner, and only in the console.
 
 ### Cluck
 
@@ -24,14 +24,20 @@ The following line should not give a visible output, it should only give output 
 
     {{#invoke:Test|cluck}}
 
+This is the next level, and it gives an additional stack trace. Still, it is only reporting in the console.
+
 ### Croak
 
 The following line should give an error message reading “Lua error: Croak called: croak croak croak.”
 
     {{#invoke:Test|croak}}
 
+This is a critical level and moves the reporting from the console and into the output page. Again it is only a one-liner, but in bright red color. Usually this should only be used for critical actions that can't be fulfilled without user interactions.
+
 ### Confess
 
 The following line should give an error message reading “Lua error in Module:Test at line 22: Confess called: confess confess confess.” The line number can change somewhat.
 
     {{#invoke:Test|confess}}
+
+This is also a critical level and produces an error message in bright red color. It gives a stack trace, and should only be used for critical actions that can't be fulfilled without user interactions.
