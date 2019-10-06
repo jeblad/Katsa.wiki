@@ -1,6 +1,6 @@
 # Examples
 
-A core example of a module can be found at [Module:Test](../module-test.lua). This example registers four spies, one for each of `carp()`, `cluck()`, `croak()`, and `confess()`.
+A core example of a module can be found at [Module:Test](examples/module-test.lua.html). This example registers four spies, one for each of `carp()`, `cluck()`, `croak()`, and `confess()`.
 
 When called they give a resulting output as described by the following. The previous example module and the following wikipages can be loaded by calling `composer import` in the Katsa extension directory.
 
@@ -11,6 +11,8 @@ When called they give a resulting output as described by the following. The prev
 The following line should not give a visible output, it should only give output in the console.
 
     {{#invoke:Test|carp}}
+
+This is 
 
 ### Cluck
 
