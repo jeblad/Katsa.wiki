@@ -8,17 +8,17 @@ When called they give a resulting output as described by the following. The prev
 
 ### Carp
 
-The following line should not give a visible output, it only gives output in the console.
+The following line should not give a visible output, it should only give output in the console.
 
     {{#invoke:Test|carp}}
 
-### cluck
+### Cluck
 
-The following line should not give a visible output, it only gives output in the console.
+The following line should not give a visible output, it should only give output in the console.
 
     {{#invoke:Test|cluck}}
 
-### croak
+### Croak
 
 The following line should give an error message reading “Lua error: Croak called: croak croak croak.”
 
