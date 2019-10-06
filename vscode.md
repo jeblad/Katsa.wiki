@@ -1,4 +1,4 @@
-# VScode extension
+# VScode
 
 Development of this extension is done in [Visual Studio Code](https://en.wikipedia.org/wiki/Visual_Studio_Code). To ease the development several VScode extensions were used.
 
