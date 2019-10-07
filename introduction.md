@@ -2,7 +2,9 @@
 
 Spies in the Katsa extension is modeled as four distinct calls that can be organized along two different dimensions. They are either doing logging or error reporting, and they are either just giving a notification or a stack trace. It is easy to extend the default behavior through use of callbacks, thus keeping the expected behavior. One typical use is to extend the granularity past the just info logging and error reporting.
 
-The name “[katsa](https://en.wikipedia.org/wiki/Katsa)” is a field intelligence officer in Mossad, the national intelligence agency of Israel. A katsa collects information and runs agents – spies – like this extension. This extension has software spies that track code execution.
+The intention with this extension is to enable inspection of simple state visits in test doubles, as implemented by the Doppelgänger extension. Intention is not to implement assertions, that is part of the Expect extension.
+
+The name [“katsa”](https://en.wikipedia.org/wiki/Katsa) is a field intelligence officer in Mossad, the national intelligence agency of Israel. A katsa collects information and runs agents – spies – like this extension. This extension has software spies that track code execution.
 
 ## Examples
 
